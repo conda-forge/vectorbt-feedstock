@@ -1,5 +1,5 @@
 {% set name = "vectorbt" %}
-{% set version = "1.2.2" %}
+{% set version = "1.2.3" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8f266750b99b95e48035ec43cedefc8c066a44d4e5f32f757a7b963e0563f0a8
+  sha256: 3d497bacef3639e1b876bd40b4fbd61c1844e98704fac735f1ca97d32da061e1
 build:
   script: {{ PYTHON }} -m pip install . -vv
   number: 0
